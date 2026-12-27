@@ -312,7 +312,7 @@ Although intended for students with existing CAD (computer-aided design) experie
 
 **Session Recordings:** 
 * Asynchronous: https://www.youtube.com/watch?v=56WnMvTAnAg.
-* In-person: To be posted.
+* In-person: https://youtu.be/b3LsrJ9fLqk.
 
 **Session Slides and File Parts:** Available at the [Session 5](https://github.com/andyeske/How-to-CAD-Disney/tree/main/Session%20Files/Session%205) folder.
 
