@@ -96,8 +96,6 @@ Although intended for students with existing CAD (computer-aided design) experie
 * Learning how to make use of the mirroring and circular patterns tools, both as a sketch and as a feature.
 * Learning how to create planes, at different angles.
 * Learning how to make an assembly of multiple parts.
-* Learning how to make an exploded view of an assembly and subsequentially animating it.
-* Learning how to create an engineering drawing of a part and assembly (including exploded views).
 
 **Session Activities:** Using the tools learned on Session 2, we’ll design two objects, namely:
 * A [Luxo, Jr.](https://static.wikia.nocookie.net/disney/images/0/00/LuxoJr_Lamp_1.jpg/revision/latest?cb=20240317035401) lamp.
