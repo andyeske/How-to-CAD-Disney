@@ -249,8 +249,8 @@ Although intended for students with existing CAD (computer-aided design) experie
 **Objective:** In this session, we’ll continue building the SolidWorks – Disney Universe by practicing how to accurately model a historic-looking building.
 
 **Session Activities:** We’ll design a set of objects, namely:
-* Main Street [Train](https://www.disneyfoodblog.com/wp-content/uploads/2021/03/2021-DLR-Disneyland-Train-Station-Stock-.jpg) Station.
-* Monorail Train [Station](https://www.disneyfanatic.com/wp-content/uploads/2022/09/Credit-Tokyo-Disney.jpeg).
+* Main Street Train [Station](https://www.disneyfoodblog.com/wp-content/uploads/2021/03/2021-DLR-Disneyland-Train-Station-Stock-.jpg).
+* Monorail [Station](https://www.disneyfanatic.com/wp-content/uploads/2022/09/Credit-Tokyo-Disney.jpeg).
 * Hybrid Magic Kingdom & EPCOT park layout (aka "CAD Kingdom") to place the models from S1 through S6.
 * Extra: finishing the Coal Wagon and Curved Track from S4. 
 
